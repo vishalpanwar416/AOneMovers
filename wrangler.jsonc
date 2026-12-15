@@ -1,0 +1,17 @@
+// Cloudflare hosting for aonemovers.ca: the static export in ./out, no server code.
+//   npm ci && npm run build && npx wrangler deploy
+{
+  "name": "aonemovers",
+  "account_id": "c1d42d888c9dd238beb06a239499c350",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "aonemovers.ca", "custom_domain": true },
+    { "pattern": "www.aonemovers.ca", "custom_domain": true }
+  ],
+  "workers_dev": true
+}
